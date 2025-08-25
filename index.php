@@ -1,10 +1,20 @@
 <?php include 'includes/session.php'; ?>
 <?php include 'includes/header.php'; ?>
-
+<?php include 'loadEnv.php'; ?>
 
 
 <?php
-$connection = mysqli_connect("localhost", "root", "password", "studentdb");
+// Load env file
+loadEnv(__DIR__ . '/.env');
+ 
+// Get DB values
+$host = getenv('HOST');
+$user = getenv('DB_USER');
+$pass = getenv('PASSWORD');
+$db   = getenv('DATABASE');
+
+$connection = mysqli_connect($host, $user, $pass, $db);
+
 if (!$connection) {
     die("Connection failed: " . mysqli_connect_error());
 }
