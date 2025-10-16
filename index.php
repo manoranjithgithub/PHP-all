@@ -20,12 +20,15 @@ if (!$connection) {
 }
 // else{
 //     echo "Connected successfully";
+// 	console.log("Connection successful");
 // }
  $query = "select * from std_table";
  $stmt = mysqli_query($connection, $query);
 while($row = mysqli_fetch_array($stmt, MYSQLI_ASSOC)){
     echo $row['std_name']. '</br>';
 }
+
+
 ?>
 
 

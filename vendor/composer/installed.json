@@ -1,7 +1,7 @@
 [
     {
         "name": "phpmailer/phpmailer",
-        "version": "v6.0.3",
+    "version": "8.2.12",
         "version_normalized": "6.0.3.0",
         "source": {
             "type": "git",
