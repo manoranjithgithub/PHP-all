@@ -75,6 +75,9 @@ class CI_Loader {
 	public $input;
 	public $lang;
 	public $load;
+	public $db;
+	public $session;
+	public $visitormodel;
 
 	/**
 	 * List of paths to load views from

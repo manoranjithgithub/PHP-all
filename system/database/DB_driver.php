@@ -216,6 +216,16 @@ abstract class CI_DB_driver {
 	public $queries			= array();
 
 	/**
+	 * Failover connections
+	 *
+	 * An array of connection settings to try if the main connection fails.
+	 * Declared here to avoid dynamic property creation in PHP 8.2+
+	 *
+	 * @var array
+	 */
+	public $failover			= array();
+
+	/**
 	 * Query times
 	 *
 	 * A list of times that queries took to execute.
