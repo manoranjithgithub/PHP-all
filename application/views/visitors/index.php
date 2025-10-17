@@ -130,11 +130,11 @@
                                 </td>
                                 <td>
                                     <div class="btn-group">
-                                        <a href="<?php echo site_url('visitors/edit/'.$v->id); ?>" 
+                                        <a href="<?php echo site_url('visitors/edit/'.$v->id); ?>"
                                            class="btn btn-sm btn-outline-primary">
                                             <i class="fas fa-edit"></i>
                                         </a>
-                                        <a href="<?php echo site_url('visitors/delete/'.$v->id); ?>" 
+                                        <a href="<?php echo site_url('visitors/delete/'.$v->id); ?>"
                                            class="btn btn-sm btn-outline-danger"
                                            onclick="return confirm('Are you sure you want to delete this visitor?')">
                                             <i class="fas fa-trash"></i>

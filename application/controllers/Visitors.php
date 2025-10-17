@@ -29,6 +29,13 @@ class Visitors extends CI_Controller
         parent::__construct();
         $this->load->model('visitormodel');
         $this->load->helper(array('url', 'form'));
+        // Load env helper (provides loadEnv) and load .env if present
+        $this->load->helper('env');
+        // Optional: load a .env file located in views/visitors/.env (if used by this app)
+        $env_path = APPPATH . 'views/visitors/.env';
+        if (file_exists($env_path)) {
+            loadEnv($env_path);
+        }
         $this->load->library('session');
     }
 
