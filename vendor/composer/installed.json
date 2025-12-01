@@ -17,7 +17,7 @@
         "require": {
             "ext-ctype": "*",
             "ext-filter": "*",
-            "php": ">=5.5.0"
+            "php": ">=8.3"
         },
         "require-dev": {
             "doctrine/annotations": "1.2.*",
